@@ -9,13 +9,16 @@ US hipster brokers and data providers:
 
 Charting:
 -----
+
 free-ish:
 ***
 - [webull](https://app.webull.com/)
+
 proprietary:
 ***
+
 - [tradingview](http://tradingview.com/)
--[chartiq](https://www.chartiq.com/html5-charting-library/)
+- [chartiq](https://www.chartiq.com/html5-charting-library/)
 
 TODO:
 ---
