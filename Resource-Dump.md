@@ -11,3 +11,7 @@ Charting:
 -----
 - [tradingview](http://tradingview.com/)
 - [webull](https://app.webull.com/)
+
+TODO:
+***
+Dump the stuff from https://github.com/pikers/piker/issues/26
