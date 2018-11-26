@@ -9,9 +9,14 @@ US hipster brokers and data providers:
 
 Charting:
 -----
-- [tradingview](http://tradingview.com/)
+free-ish:
+***
 - [webull](https://app.webull.com/)
+proprietary:
+***
+- [tradingview](http://tradingview.com/)
+-[chartiq](https://www.chartiq.com/html5-charting-library/)
 
 TODO:
-***
+---
 Dump the stuff from https://github.com/pikers/piker/issues/26
