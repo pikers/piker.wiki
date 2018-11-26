@@ -18,7 +18,7 @@ proprietary:
 ***
 
 - [tradingview](http://tradingview.com/)
-- [chartiq](https://www.chartiq.com/html5-charting-library/), ([github](https://github.com/ChartIQ)
+- [chartiq](https://www.chartiq.com/html5-charting-library/), ([github](https://github.com/ChartIQ))
 
 TODO:
 ---
