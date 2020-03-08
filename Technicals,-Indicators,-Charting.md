@@ -17,3 +17,9 @@ Every heading is a link to a major resource (normally wikipedia) but further ref
 ### Renko
  - [trading view support](https://www.tradingview.com/blog/en/renko-charts-based-on-ohlc-17013/)
 
+## Charting:
+- [webull](https://app.webull.com/)
+- [tradingview](http://tradingview.com/)
+- [chartiq](https://www.chartiq.com/html5-charting-library/), ([github](https://github.com/ChartIQ))
+
+
