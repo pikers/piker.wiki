@@ -15,19 +15,6 @@ Recommended CAD brokers with APIs:
   - lowest commission, best fills, most sophisticated broker for anything automated
   - free CSE L1 via PURE ATS (for now)
 
-Charting:
------
-
-free-ish charting:
-***
-- [webull](https://app.webull.com/)
-
-proprietary:
-***
-
-- [tradingview](http://tradingview.com/)
-- [chartiq](https://www.chartiq.com/html5-charting-library/), ([github](https://github.com/ChartIQ))
-
 Derivatives Pricing:
 ---
 - [canadianwarrants](http://canadianwarrants.com/)
