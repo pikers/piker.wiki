@@ -17,9 +17,21 @@ Every heading is a link to a major resource (normally wikipedia) but further ref
 ### Renko
  - [trading view support](https://www.tradingview.com/blog/en/renko-charts-based-on-ohlc-17013/)
 
-## Charting:
-- [webull](https://app.webull.com/)
-- [tradingview](http://tradingview.com/)
-- [chartiq](https://www.chartiq.com/html5-charting-library/), ([github](https://github.com/ChartIQ))
+## Charting Platforms:
+### [webull](https://app.webull.com/)
+A new US broker offering a full trading platform and free real-time data.
+- an extensive [charting app](https://app.webull.com/stocks) with free real-time data for US and CSE securities, a few currency pairs and many indices
+- a reverse engineering project for their API is [currently underway on Github](https://github.com/tedchou12/webull/)
+ 
+### [tradingview](http://tradingview.com/)
+The next-gen web charting platform.
+- realtime data for US securities 
+- they have a decent [wiki](https://www.tradingview.com/wiki/Main_Page)
+- a pine script (their declarative scripting language) [user manual](https://www.tradingview.com/pine-script-docs/en/v4/index.html)
+- up to 3 free studies per chart
+
+### [chartiq](https://www.chartiq.com/html5-charting-library/)
+- a paid for HTML5 library for embedding in web services
+- they have a [github](https://github.com/ChartIQ)
 
 
