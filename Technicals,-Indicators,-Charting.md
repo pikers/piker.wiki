@@ -2,7 +2,7 @@ This page contains notes and links to resources on various technical indicators,
 Every heading is a link to a major resource (normally wikipedia) but further references are encouraged in each topic's *resources* subsection.
 
 ## Volatility:
-### [Average True Range](https://en.wikipedia.org/wiki/Average_true_range)
+### ATR: [Average True Range](https://en.wikipedia.org/wiki/Average_true_range)
 #### Properties:
  
  - Useful for *back-adjustments* in futures as well as a volatility measure
