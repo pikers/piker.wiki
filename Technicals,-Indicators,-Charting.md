@@ -16,6 +16,7 @@ Every heading is a link to a major resource (normally wikipedia) but further ref
 ## Non-regular Charting:
 ### Renko
  - [trading view support](https://www.tradingview.com/blog/en/renko-charts-based-on-ohlc-17013/)
+ - [what are renko bars](https://renkotraders.com/renko-trading-basics/what-are-renko-bars/)
 
 ## Charting Platforms:
 ### [webull](https://app.webull.com/)
