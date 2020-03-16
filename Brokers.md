@@ -4,3 +4,7 @@ Probably the main broker you should be using if anywhere else but the US
 - [IBController user guide](https://github.com/ib-controller/ib-controller/blob/master/userguide.md)
 - [forum discussion](https://groups.io/g/twsapi/topic/reliably_running_ib_gateway/5425595?20,0,0,0::recentpostdate%2Fsticky,,,20,2,0,5425595) on reliably running IBG in the cloud
 - [ib_insync](https://github.com/erdewit/ib_insync)
+
+### Questrade
+- [api documentation](https://www.questrade.com/api/documentation/rest-operations/market-calls/markets-quotes-id)
+- [admin fees](https://www.questrade.com/pricing/self-directed-commissions-plans-fees/administrative)
