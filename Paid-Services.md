@@ -1,6 +1,6 @@
 A WIP list of interesting (paid for) services that either have or need feedback from a piker:
 
-### Paid News Feeds
+### News Feeds
 - [redbox](https://www.redboxglobal.co.uk/): 
   - 7 day free trial
   - 15m [delayed twitter feed](https://twitter.com/redboxwire)
@@ -10,5 +10,7 @@ A WIP list of interesting (paid for) services that either have or need feedback 
 
 ### Automatic charting / pattern analysis
 
-### 
+### Trading Systems
+- [BlackBox Stocks](https://www.algowins.com/rant/blackboxstocks-review/)
+  - [review from algowins.com](https://www.algowins.com/rant/blackboxstocks-review/)
  
