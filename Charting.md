@@ -9,6 +9,7 @@ The next-gen web charting platform.
 - realtime data for US securities 
 - they have a decent [wiki](https://www.tradingview.com/wiki/Main_Page)
 - a pine script (their declarative scripting language) [user manual](https://www.tradingview.com/pine-script-docs/en/v4/index.html)
+- [House rules and community guidelines](https://www.tradingview.com/house-rules/#scripts)
 - up to 3 free studies per chart
 
 ### [chartiq](https://www.chartiq.com/html5-charting-library/)
