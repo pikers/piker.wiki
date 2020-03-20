@@ -1,5 +1,9 @@
 This page contains notes and links to resources on various uncommon technical indicators, patterns and charting resources. The collection seems important since you may not get exposed to such techniques and heuristics without firsthand experience trading or inside a trading community.
 
+## Notable Trading View Contributors
+- [robbooker](https://www.tradingview.com/u/robbooker/#published-scripts)
+- [HPotter](https://www.tradingview.com/u/HPotter/#published-scripts)
+
 ## Volatility:
 ### ATR: [Average True Range](https://en.wikipedia.org/wiki/Average_true_range)
 #### Properties:
