@@ -4,11 +4,12 @@ A new US broker offering a full trading platform and free real-time data.
 - an extensive [charting app](https://app.webull.com/stocks) with free real-time data for US and CSE securities, a few currency pairs and many indices
 - a reverse engineering project for their API is [currently underway on Github](https://github.com/tedchou12/webull/)
  
-### [tradingview](http://tradingview.com/)
+### [trading view](http://tradingview.com/)
 The next-gen web charting platform.
 - realtime data for US securities 
 - they have a decent [wiki](https://www.tradingview.com/wiki/Main_Page)
 - a pine script (their declarative scripting language) [user manual](https://www.tradingview.com/pine-script-docs/en/v4/index.html)
+  - for example checkout the [strategies section](https://www.tradingview.com/pine-script-docs/en/v4/essential/Strategies.html)
 - [House rules and community guidelines](https://www.tradingview.com/house-rules/#scripts)
 - up to 3 free studies per chart
 - A neat [blog post](https://kodify.net/tradingview/strategy-settings/order-size-quantity/) on writing strats
