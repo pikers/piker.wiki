@@ -13,6 +13,7 @@ The next-gen web charting platform.
 - [House rules and community guidelines](https://www.tradingview.com/house-rules/#scripts)
 - up to 3 free studies per chart
 - A neat [blog post](https://kodify.net/tradingview/strategy-settings/order-size-quantity/) on writing strats
+- The stack overflow [questions section](https://stackoverflow.com/questions/tagged/pine-script)
 
 ### [chartiq](https://www.chartiq.com/html5-charting-library/)
 - a paid for HTML5 library for embedding in web services
