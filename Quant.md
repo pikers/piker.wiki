@@ -1,4 +1,4 @@
-Before reading any of this make sure you check out [awecome-quant](https://github.com/wilsonfreitas/awesome-quant).
+Before reading any of this make sure you check out [awesome-quant](https://github.com/wilsonfreitas/awesome-quant).
 
 #### Fields of study:
 - [FSP](https://en.wikipedia.org/wiki/Financial_signal_processing): the DSP of finance
