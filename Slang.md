@@ -11,3 +11,5 @@ Enjoy this glossary of common retail trader slang.
 - **fds**: Long option contracts that expire withing the day (or within a few days) that are purchased as a pure gamble and are highly likely to lose all their value.
 - **lottos**: A highly risky position entry (usually long options) that are purchased with prior profits as a pure gamble on an outcome unlikely to happen.
 - **whales**: big traders who can move around the price with their piles of money.
+- **fud**: Acronym for *fear uncertainty and doubt*.
+- **fomo**: Acronym for *fear of missing out*.
