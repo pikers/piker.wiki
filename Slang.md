@@ -13,3 +13,4 @@ Enjoy this glossary of common retail trader slang.
 - **whales**: big traders who can move around the price with their piles of money.
 - **fud**: Acronym for *fear uncertainty and doubt*.
 - **fomo**: Acronym for *fear of missing out*.
+- **alh**/**atl**: Acronym for *All time high/low*.
