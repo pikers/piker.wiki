@@ -3,6 +3,7 @@ If you're a (shudder) windows user here are some instructions and guides on how 
 #### VMs
 - list of [supported Linux distributions](https://docs.microsoft.com/en-us/windows-server/virtualization/hyper-v/Supported-Linux-and-FreeBSD-virtual-machines-for-Hyper-V-on-Windows?redirectedfrom=MSDN)
 - list of [supported Ubuntu VMs](https://docs.microsoft.com/en-us/windows-server/virtualization/hyper-v/supported-ubuntu-virtual-machines-on-hyper-v)
+- long [how to](https://www.windowscentral.com/how-run-linux-distros-windows-10-using-hyper-v) on setting up a linux VM on win 10
 - how to [configure dynamic memory](https://docs.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2012-R2-and-2012/hh831766(v=ws.11)) to avoid allocating too much RAM away from windows
 
 #### Containers
