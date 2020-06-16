@@ -1,7 +1,7 @@
 Welcome to `piker`.
 
 - We are a nascent community of traders who seek to to bring openness and clarity to market systems and the economic machinery currently breaking down our planet.
-- Pointing out out charlatans and incrementally removing their power is a prime objective.
+- Pointing out charlatans and incrementally removing their power is a prime objective.
 - We employ an anti-fragile approach both in strategy and technology.
 - Our goals are in opposition to market owning/making cartel.
 
