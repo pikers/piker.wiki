@@ -13,4 +13,7 @@ A WIP list of interesting (paid for) services that either have or need feedback 
 ### Trading Systems
 - [BlackBox Stocks](https://www.algowins.com/rant/blackboxstocks-review/)
   - [review from algowins.com](https://www.algowins.com/rant/blackboxstocks-review/)
+
+### Algo traffic detection
+- [FlowTrade](https://flowtrade.com/sales/)
  
