@@ -6,6 +6,7 @@ Probably the main broker you should be using if anywhere else but the US
 - [ib_insync](https://github.com/erdewit/ib_insync): python `asyncio` based api around the TCP message protocol
 - you can be both long and short an instrument if you [have more then one account](https://ibkr.info/zh-hant/node/593)
 - web based [symbol search utility](https://misc.interactivebrokers.com/cstools/contract_info/v3.10/index.php)
+- api docs for [tick types](https://interactivebrokers.github.io/tws-api/tick_types.html)
 
 ### Questrade
 - [api documentation](https://www.questrade.com/api/documentation/rest-operations/market-calls/markets-quotes-id)
