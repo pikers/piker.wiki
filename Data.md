@@ -8,3 +8,4 @@ Information on short positioning in multiple markets
 - [shortdata.ca](https://shortdata.ca/): daily Canadian market short data
 - [nakedshortreport](https://nakedshortreport.com/): naked shorting info on US equities and funds
 - [IB short stock availability lists](https://www.interactivebrokers.com/en/index.php?f=14527#sf_availability) by region
+- [Hedge fund performance tracker](https://hedgefundtracker.com/)
