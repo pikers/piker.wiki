@@ -7,6 +7,7 @@ Probably the main broker you should be using if anywhere else but the US
 - [headless IB gateway instructions](https://github.com/roblav96/headless-ib-gateway-installation-ubuntu-server)
 - [IBController user guide](https://github.com/ib-controller/ib-controller/blob/master/userguide.md)
 - [forum discussion](https://groups.io/g/twsapi/topic/reliably_running_ib_gateway/5425595?20,0,0,0::recentpostdate%2Fsticky,,,20,2,0,5425595) on reliably running IBG in the cloud
+- [service status panel](https://blog.softwaremill.com/structured-concurrency-and-pure-functions-92dd8ed1a9f2) for if/when they go down (which rarely happens)
 
 ### Questrade
 - [api documentation](https://www.questrade.com/api/documentation/rest-operations/market-calls/markets-quotes-id)
