@@ -12,5 +12,6 @@ Before reading any of this make sure you check out [awesome-quant](https://githu
 #### Derivative Strats:
 - [delta neutral](https://en.wikipedia.org/wiki/Delta_neutral)
 
-### Peeps to follow:
+### Peeps to follow / Blogs:
 - [Brian Christopher @ BlackArbs](https://www.blackarbs.com/about): [github](https://github.com/BlackArbsCEO), [gists](https://gist.github.com/BlackArbsCEO)
+- https://pythonforfinance.net/
