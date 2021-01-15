@@ -5,3 +5,6 @@ Just a dump of educational links for now:
 ### Max Pain
 - http://stocks.tradingvolatility.net/maxPain
 - http://maximum-pain.com/options/
+
+### Theory resources
+- [nope theory](https://thenope.info/nope/default/nope)
