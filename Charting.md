@@ -1,6 +1,6 @@
 ## Charting Platforms:
 ### [webull](https://app.webull.com/)
-A new US broker offering a full trading platform and free real-time data.
+A new US (made in china) broker offering a full trading platform and free real-time data.
 - an extensive [charting app](https://app.webull.com/stocks) with free real-time data for US and CSE securities, a few currency pairs and many indices
 - a reverse engineering project for their API is [currently underway on Github](https://github.com/tedchou12/webull/)
  
