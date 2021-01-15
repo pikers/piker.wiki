@@ -7,4 +7,5 @@ Just a dump of educational links for now:
 - http://maximum-pain.com/options/
 
 ### Theory resources
-- [nope theory](https://thenope.info/nope/default/nope)
+- [nope theory](https://thenope.info/nope/default/nope) (page down last checked)
+  - [blog post](https://nope-its-lily.medium.com/interpreting-the-nope-a-brief-users-guide-41c57c1b47a0) doing an intro / primer
