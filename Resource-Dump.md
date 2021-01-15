@@ -7,14 +7,6 @@ US hipster brokers and data providers:
 - [alpaca](https://www.bccn-berlin.de/master-program.html)
 - [polygon](https://polygon.io/pricing)
 
-Recommended CAD brokers with APIs:
--------
-- (data): [Questrade](https://www.questrade.com/api/documentation)
-  - free real-time snap quote L1 polling for NA equities and options (`piker` supports this natively)
-- (orders): [IB](http://interactivebrokers.github.io/tws-api/)
-  - lowest commission, best fills, most sophisticated broker for anything automated
-  - free CSE L1 via PURE ATS (for now)
-
 Derivatives Pricing:
 ---
 - [canadianwarrants](http://canadianwarrants.com/)
