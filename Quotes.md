@@ -17,3 +17,7 @@
 > It’s not worth doing something unless you were doing something that someone, somewhere, would much rather you weren’t doing.
 
 *- Sir Terence David John Pratchett*
+
+> In corporation religions as in others, the heretic must be cast out not because of the probability that he is wrong but because of the possibility that he is right.
+
+*- Antony Jay*
