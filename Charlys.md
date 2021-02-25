@@ -18,3 +18,7 @@ This first entry is obviously a test to see if github can handle free speech or 
   - https://www.breitbart.com/tech/2021/01/23/amazon-fights-against-mail-in-voting-in-union-decision-to-preserve-vote-fidelity/
   - https://observer.com/2020/04/amazon-whole-foods-anti-union-technology-heat-map/
   - https://www.tbray.org/ongoing/When/202x/2020/04/29/Leaving-Amazon
+
+- Cim Jamer
+  - https://www.youtube.com/watch?v=gyaPf6qXLa8
+  - https://www.youtube.com/watch?v=xVp77PCc6xM
