@@ -10,6 +10,7 @@ A growing list of peeps who do not seem to be out for anyone's good but their ow
   - https://www.bloomberg.com/news/articles/2020-12-13/bill-gates-doesn-t-see-a-formal-role-in-biden-administration?sref=ZMFHsM5Z
   - https://patentscope2.wipo.int/search/en/detail.jsf;jsessionid=E4616498010A0312BF5CF1EE60423676?docId=WO2020060606&tab=PCTDESCRIPTION
   - https://www.youtube.com/watch?v=wvjwYgu1Mgg&ab_channel=TheJimmyDoreShow
+  - https://markets.businessinsider.com/currencies/news/bill-gates-not-bullish-bitcoin-uses-energy-elon-musk-boom-2021-2-1030111996
 
 
 This first entry is obviously a test to see if github can handle free speech or if they've joined the *Censorship Inc.* crowd since selling out to the propietary OS company was their play.
