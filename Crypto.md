@@ -18,3 +18,4 @@
 
 ## Decentralized Exchanges:
 * NewDEX (2018) - [link](newdex.vip)
+  - [trading UI](https://newdex.io/trade/newdexissuer-ndx-eos)
