@@ -10,8 +10,10 @@
 ### KR Based:
 * Probit (2018) - [link](probit.com/en-us/)
 
-### CN Based
+### CN Based:
 * Binance (2017) - [link](binance.com)
+
+### SG Based:
 * Cointiger (2017) - [link](cointiger.com)
 
 ## Decentralized Exchanges:
