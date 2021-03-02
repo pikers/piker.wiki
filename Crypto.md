@@ -6,7 +6,7 @@ Decent blog posts:
 #### Centralized:
 
 * [Kraken](https://kraken.com) (2011)
-  - trading UI
+  - [trading UI](https://trade.kraken.com/charts)
   - web requests api
   - websocket api
   - funding info
