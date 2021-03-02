@@ -6,10 +6,12 @@ Decent blog posts:
 #### Centralized:
 
 * [Kraken](https://kraken.com) (2011)
+  - tech support [reddit group](https://www.reddit.com/r/KrakenSupport)
+  - [status page](https://status.kraken.com/)
   - [trading UI](https://trade.kraken.com/charts)
-  - web requests api
-  - websocket api
-  - funding info
+  - ReST api [docs](https://www.kraken.com/features/api)
+  - websocket api [docs](https://docs.kraken.com/websockets/)
+  - [fiat funding](https://support.kraken.com/hc/en-us/categories/360000032263-Fiat-Funding) info
 
 * Coinbase (2012) - [link](coinbase.com) 
 * P2PB2B (2018) - [link](p2pb2b.io)
