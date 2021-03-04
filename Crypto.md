@@ -12,6 +12,7 @@ Decent blog posts:
   - ReST api [docs](https://www.kraken.com/features/api)
   - websocket api [docs](https://docs.kraken.com/websockets/)
   - [fiat funding](https://support.kraken.com/hc/en-us/categories/360000032263-Fiat-Funding) info
+  - [tech blog](https://blog.kraken.com/post/7964/oxidizing-kraken/)
 
 * Coinbase (2012) - [link](coinbase.com) 
 * P2PB2B (2018) - [link](p2pb2b.io)
