@@ -8,10 +8,11 @@ A WIP list of interesting (possibly paid for) services that are not conventional
 ### News Feeds
 - [redbox](https://www.redboxglobal.co.uk/): 
   - 7 day free trial
-  - 15m [delayed twitter feed](https://twitter.com/redboxwire)
-
-### `twtr` feeds
+  
+### `twtr` news feeds
 - https://twitter.com/FirstSquawk
+- https://twitter.com/redboxwire (15m delayed)
+
 
 ### Automatic charting / pattern analysis
 
