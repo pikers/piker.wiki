@@ -10,8 +10,8 @@ A WIP list of interesting (possibly paid for) services that are not conventional
   - 7 day free trial
   - 15m [delayed twitter feed](https://twitter.com/redboxwire)
 
-### Free News Feeds
-- [bloomy on freeintertv](http://www.freeintertv.com/view/id-370)
+### `twtr` feeds
+- https://twitter.com/FirstSquawk
 
 ### Automatic charting / pattern analysis
 
