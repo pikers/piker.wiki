@@ -1,4 +1,7 @@
-A WIP list of interesting (paid for) services that either have or need feedback from a piker:
+A WIP list of interesting (possibly paid for) services that are not conventional sources of data. 
+
+### Alt Data
+- [quiver quantitative](https://www.quiverquant.com/) (requires signup, slow af)
 
 ### News Feeds
 - [redbox](https://www.redboxglobal.co.uk/): 
