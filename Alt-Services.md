@@ -1,7 +1,9 @@
 A WIP list of interesting (possibly paid for) services that are not conventional sources of data. 
 
 ### Alt Data
-- [quiver quantitative](https://www.quiverquant.com/) (requires signup, slow af)
+- [quiver quantitative](https://www.quiverquant.com/) (requires signup for some feats, slow af)
+  - some interesting data sets like [house of congress](https://www.quiverquant.com/sources/housetrading) and [senator trading](https://www.quiverquant.com/sources/senatetrading)
+  - wsb [ticker mentions charts](https://www.quiverquant.com/wallstreetbets/)
 
 ### News Feeds
 - [redbox](https://www.redboxglobal.co.uk/): 
