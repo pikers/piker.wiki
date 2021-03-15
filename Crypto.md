@@ -1,5 +1,6 @@
 Decent blog posts:
 - [Modeling Bitcoin Value with Scarcity](https://medium.com/@100trillionUSD/modeling-bitcoins-value-with-scarcity-91fa0fc03e25) (mar 2019)
+- [Bitcoin privacy](https://danheld.substack.com/p/bitcoin-privacy) (or lack thereof)
 ---------
 
 ### Exchanges
@@ -23,3 +24,6 @@ Decent blog posts:
 #### Decentralized:
 * NewDEX (2018) - [link](newdex.vip)
   - [trading UI](https://newdex.io/trade/newdexissuer-ndx-eos)
+
+### Projects infos
+
