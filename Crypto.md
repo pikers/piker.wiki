@@ -7,6 +7,9 @@ BTC reads:
 ### Exchanges
 #### Centralized w fiat and KYC:
 
+* [crypto.com](cryptop.com)
+  - [trading UI](https://crypto.com/exchange/trade/spot/BTC_USDT) uses tv
+
 * [Kraken](https://kraken.com) (2011)
   - tech support [reddit group](https://www.reddit.com/r/KrakenSupport)
   - [status page](https://status.kraken.com/)
