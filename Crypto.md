@@ -1,10 +1,11 @@
-Decent blog posts:
+BTC reads:
 - [Modeling Bitcoin Value with Scarcity](https://medium.com/@100trillionUSD/modeling-bitcoins-value-with-scarcity-91fa0fc03e25) (mar 2019)
 - [Bitcoin privacy](https://danheld.substack.com/p/bitcoin-privacy) (or lack thereof)
+- reddit on [tainted btc](https://www.reddit.com/r/Monero/comments/m4sfsh/skepticism_sunday_march_14_2021/gqwdjfl/)
 ---------
 
 ### Exchanges
-#### Centralized:
+#### Centralized w fiat and KYC:
 
 * [Kraken](https://kraken.com) (2011)
   - tech support [reddit group](https://www.reddit.com/r/KrakenSupport)
@@ -21,9 +22,15 @@ Decent blog posts:
 * Binance (2017) - [link](binance.com)
 * Cointiger (2017) - [link](cointiger.com)
 
+#### Centralized, crypto only, no KYC:
+ - [stealthex](https://stealthex.io)
+
 #### Decentralized:
 * NewDEX (2018) - [link](newdex.vip)
   - [trading UI](https://newdex.io/trade/newdexissuer-ndx-eos)
 
 ### Projects infos
-
+monero:
+ - [avoid list](https://www.reddit.com/r/monero/wiki/avoid)
+ - [fluffypony drama on reddit](https://www.reddit.com/r/Monero/comments/6d5yt5/what_fluffypony_just_did_is_not_ok/)
+ - `don't buy monero` [sticker](https://github.com/monero-ecosystem/dont-buy-monero-sticker) 
