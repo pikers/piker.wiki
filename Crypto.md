@@ -16,6 +16,7 @@ BTC reads:
   - [trading UI](https://trade.kraken.com/charts)
   - ReST api [docs](https://www.kraken.com/features/api)
   - [zero-to-monero book](https://web.getmonero.org/library/Zero-to-Monero-2-0-0.pdf) good read for newbz
+  - the [`xmrig`](https://xmrig.com/docs/miner) miner
   - websocket api [docs](https://docs.kraken.com/websockets/)
   - [fiat funding](https://support.kraken.com/hc/en-us/categories/360000032263-Fiat-Funding) info
   - [tech blog](https://blog.kraken.com/post/7964/oxidizing-kraken/)
