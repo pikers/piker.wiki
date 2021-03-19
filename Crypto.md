@@ -35,7 +35,7 @@ BTC reads:
   - [trading UI](https://newdex.io/trade/newdexissuer-ndx-eos)
 
 ### Projects Specific
-monero:
+`monero`:
  - [avoid list](https://www.reddit.com/r/monero/wiki/avoid)
  - [fluffypony drama on reddit](https://www.reddit.com/r/Monero/comments/6d5yt5/what_fluffypony_just_did_is_not_ok/)
  - `don't buy monero` [sticker](https://github.com/monero-ecosystem/dont-buy-monero-sticker) 
@@ -43,3 +43,8 @@ monero:
  - [daemon `docker` container](https://github.com/lalanza808/docker-monero-node) on github
  - another [cool github project](https://github.com/lalanza808/xmr-node-cannon-do) for running your own dynamic daemon cloud on DO
  - [`xmrig`](https://xmrig.com/docs/miner) mining system
+
+[`solana`](https://solana.com/):
+ - [intro to proof-of-history](https://medium.com/solana-labs/proof-of-history-a-clock-for-blockchain-cf47a61a9274)
+ - [blog post](https://medium.com/solana-labs/sealevel-parallel-processing-thousands-of-smart-contracts-d814b378192) on parallel proc smart tracts
+ - [forum discussion](https://forums.solana.com/t/stake-yield-throttling-proposal-discussion/855/5) on stake yield throttling
