@@ -42,3 +42,4 @@ monero:
  - [monero ecosystem org](https://github.com/monero-ecosystem) on github
  - [daemon `docker` container](https://github.com/lalanza808/docker-monero-node) on github
  - another [cool github project](https://github.com/lalanza808/xmr-node-cannon-do) for running your own dynamic daemon cloud on DO
+ - [`xmrig`](https://xmrig.com/docs/miner) mining system
