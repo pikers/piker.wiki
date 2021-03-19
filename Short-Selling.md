@@ -1,3 +1,5 @@
+In case you don't *get it*, watch [this](https://www.reddit.com/r/wallstreetbets/comments/m5xyoy/hulu_gme_special_they_cut_off_jim_cramer_to_let_a/?utm_source=share&utm_medium=web2x&context=3)
+
 Writeups:
 - the [secret to it](http://www.blackarbs.com/blog/the-secret-to-shorting-stocks) by `BlackArbs`
 - [IBBorrowDesk](https://iborrowdesk.com/) website which scrapes from daily ib short lists
