@@ -1,4 +1,4 @@
-Propagandists and centralist try to brand skeptics as nutters since skepticism and critical thinking is generally an affront to their charly thinking.
+Propagandists and centralist try to brand skeptics as nutters since skepticism and critical thinking is generally an affront to their charly narrative.
 
 Despite many taking theories too far (and despite it being pretty fun) we should try to stick to being rational and well researched where possible about things that seem to fit the *inverse hanlon's razor* scenario.
 
