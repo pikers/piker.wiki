@@ -22,4 +22,12 @@ A WIP list of interesting (possibly paid for) services that are not conventional
 
 ### Algo traffic detection
 - [FlowTrade](https://flowtrade.com/sales/)
+
+
+### Auto-advisors
+The new tina rage with "AI".
+
+Starting a test list:
+- https://www.toggle.global/copilot
+- 
  
