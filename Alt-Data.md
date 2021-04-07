@@ -4,6 +4,7 @@ A WIP list novel / next-gen (possibly paid for) data services.
 - [quiver quantitative](https://www.quiverquant.com/) (requires signup for some feats, slow af)
   - some interesting data sets like [house of congress](https://www.quiverquant.com/sources/housetrading) and [senator trading](https://www.quiverquant.com/sources/senatetrading)
   - wsb [ticker mentions charts](https://www.quiverquant.com/wallstreetbets/)
+  - [off-exchange short interest](https://www.quiverquant.com/offexchange/)
 
 
 ### Automatic charting / pattern analysis
