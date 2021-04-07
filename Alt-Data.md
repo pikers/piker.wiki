@@ -6,8 +6,11 @@ A WIP list novel / next-gen (possibly paid for) data services.
   - wsb [ticker mentions charts](https://www.quiverquant.com/wallstreetbets/)
   - [off-exchange short interest](https://www.quiverquant.com/offexchange/)
 
+---
 
 ### Automatic charting / pattern analysis
+
+---
 
 ### Trading Systems
 - [BlackBox Stocks](https://www.algowins.com/rant/blackboxstocks-review/)
@@ -23,4 +26,8 @@ The new tina rage with "AI".
 Starting a test list:
 - https://www.toggle.global/copilot
 - 
- 
+
+---
+
+### Options helpers
+ - [stonkmath](http://stonk-math.com/)
