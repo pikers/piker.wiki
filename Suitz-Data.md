@@ -9,3 +9,4 @@ Information on short positioning in multiple markets
 - [nakedshortreport](https://nakedshortreport.com/): naked shorting info on US equities and funds
 - [IB short stock availability lists](https://www.interactivebrokers.com/en/index.php?f=14527#sf_availability) by region
 - [Hedge fund performance tracker](https://hedgefundtracker.com/)
+- [quiver quantitative off-exchange data](https://www.quiverquant.com/offexchange/)
