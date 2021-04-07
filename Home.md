@@ -1,6 +1,6 @@
 Welcome to `piker`.
 
-- we are a nascent community of traders who seek to to bring openness and clarity to market systems and the economic machinery behind them.
+- we are a nascent community of traders who seek to to bring openness and clarity to market systems and economic machinery.
 - pointing out charlatans (*charlys*) and incrementally removing their power is a prime objective.
 - we are [anti-fragile](https://en.wikipedia.org/wiki/Antifragile) in strategy, technology and philosophy.
 - we are in opposition to market owning/making/painting cartel.
