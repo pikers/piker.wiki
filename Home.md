@@ -1,4 +1,4 @@
-Welcome to `piker`.
+welcome `piker`.
 
 - we are a nascent community of traders who seek to to bring openness and clarity to market systems and economic machinery.
 - pointing out charlatans (*charlys*) and incrementally removing their power is a prime objective.
@@ -6,7 +6,7 @@ Welcome to `piker`.
 - we are in opposition to market owning/making/painting cartel.
 - we strive to operate on an optimal combination of [crocker's rules](http://sl4.org/crocker.html) and [charity](https://en.wikipedia.org/wiki/Principle_of_charity); we include the non-inclusive.
 
-This wiki is a stomping ground for ideas and resources that aren't clearly aggregated anywhere else and are often not easily found by retail investors in quality form.
+this wiki is a stomping ground for ideas and resources that aren't clearly aggregated anywhere else and are often not easily found by retail traders in quality form.
  
 You will find many things trading and many things tailored to the financial nerd.
 
