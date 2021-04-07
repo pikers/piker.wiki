@@ -5,6 +5,6 @@ Working list of feeds some free some paid for (or delayed and free):
 - [redbox](https://www.redboxglobal.co.uk/): 
   - 7 day free trial
 ---
-### `twtr` news feeds
+### `twtr` (happier, more productive...) news feeds
 - https://twitter.com/FirstSquawk
 - https://twitter.com/redboxwire (15m delayed)
