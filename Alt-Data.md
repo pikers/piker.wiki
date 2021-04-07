@@ -33,4 +33,4 @@ Starting a test list:
 ---
 
 ### Options helpers
- - [stonkmath](http://stonk-math.com/)
+ - [stonkmath](http://stonk-math.com/) which was [introduced on wsb](https://teddit.net/r/wallstreetbets/comments/mi4ez5/profitmaximizing_your_options_strategy_part_2/)
