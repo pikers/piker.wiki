@@ -1,1 +1,2 @@
 - https://www.youtube.com/watch?v=1zi7XVudxME
+- https://teddit.net/r/wallstreetbets/comments/mmoscr/some_presqueeze_hype_for_you_gentlemen/
