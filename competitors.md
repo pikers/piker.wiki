@@ -19,8 +19,17 @@ The next-gen web charting platform.
 - a paid for HTML5 library for embedding in web services
 - they have a [github](https://github.com/ChartIQ)
 
-## Non-regular Charting:
+## Non-regular Charting technique:
 ### Renko
  - [trading view support](https://www.tradingview.com/blog/en/renko-charts-based-on-ohlc-17013/)
  - [what are renko bars](https://renkotraders.com/renko-trading-basics/what-are-renko-bars/)
+
+----
+
+## 3D visuals
+
+- 3d L2 feeds:
+  - [reddit post](https://www.reddit.com/r/Daytrading/comments/hgf9ow/developing_a_soundscape_which_represents_trading/?utm_medium=android_app&utm_source=share) with a linked [web app test site: `bionictrader.io`](https://dev.bionictrader.io)
+
+- algorithmic historical L2 display from Qbrokers: https://vimeo.com/386060431
 
