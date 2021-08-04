@@ -33,6 +33,8 @@ libs
 books / blogs:
 - https://github.com/Rachnog/Advanced-Deep-Trading
 - https://jfaleiro.wordpress.com/tag/computational-trading/
+- https://epchan.blogspot.com/
+  - of note: https://epchan.blogspot.com/2019/04/the-most-overlooked-aspect-of.html
 
 
 PAID FOR
