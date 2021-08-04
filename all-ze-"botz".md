@@ -35,6 +35,8 @@ books / blogs:
 - https://jfaleiro.wordpress.com/tag/computational-trading/
 - https://epchan.blogspot.com/
   - of note: https://epchan.blogspot.com/2019/04/the-most-overlooked-aspect-of.html
+- http://www.blackarbs.com/blog
+  - for stat arb newbs: http://www.blackarbs.com/blog/a-dead-simple-2-asset-portfolio-that-crushes-the-sampp500-part-4
 
 
 PAID FOR
