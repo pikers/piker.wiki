@@ -42,6 +42,7 @@ books / blogs:
 PAID FOR
 --------
 - the [RobinVol](https://robintradinghub.com/robinvol/) automated trading sys from [robintradinghub](https://robintradinghub.com/)
+  - https://robintradinghub.com/three-years-of-live-trading/
 - https://trading.wunderbit.co/en
   - https://docs.wunderbit.co/
 - https://psyquation.com/#premium
