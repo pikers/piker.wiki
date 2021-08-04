@@ -4,7 +4,7 @@ resource lists:
 - awesome quant: https://github.com/wilsonfreitas/awesome-quant
   - (anything below is [hopefully] not in here already)
 - https://www.coursera.org/courses?query=trading%20algorithms
-- our own mini-list: 
+- our own mini-list: https://github.com/pikers/piker/issues/89
 
 ---
 "algo trading":
@@ -13,9 +13,13 @@ resource lists:
 - https://github.com/jesse-ai/jesse
 - 
 
+
+---
+trading "systems":
+- https://github.com/microsoft/qlib-server
+
 ---
 libs
-- econ lib: https://quantecon.org/quantecon-py/
 
 ---
 "backtesting":
