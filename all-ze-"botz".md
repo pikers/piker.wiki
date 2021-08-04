@@ -5,21 +5,23 @@ resource lists:
   - (anything below is [hopefully] not in here already)
 - https://www.coursera.org/courses?query=trading%20algorithms
 - our own mini-list: https://github.com/pikers/piker/issues/89
+- https://github.com/georgezouq/awesome-ai-in-finance
 
 ---
 "algo trading":
 - https://github.com/CoinAlpha/hummingbot
 - https://github.com/alpacahq/example-hftish
-- https://github.com/jesse-ai/jesse
-- 
-
 
 ---
-trading "systems":
+trading / anal "systems":
 - https://github.com/microsoft/qlib-server
+- [quantlet](http://quantlet.net/)
+  - [MA example notebook](http://quantlet.net/)
+  - [MA xover writeup](http://quantlet.net/)
 
 ---
 libs
+- [Quantlib](https://www.quantlib.org/) (C++) with [repo](https://github.com/lballabio/QuantLib)
 
 ---
 "backtesting":
@@ -27,15 +29,16 @@ libs
 - https://github.com/fja05680/pinkfish/tree/master/pinkfish
 
 ---
-books:
+books / blogs:
 - https://github.com/Rachnog/Advanced-Deep-Trading
+- https://jfaleiro.wordpress.com/tag/computational-trading/
 
 
 PAID FOR
 --------
-- https://robintradinghub.com/robinvol/
+- the [RobinVol](https://robintradinghub.com/robinvol/) automated trading sys from [robintradinghub](https://robintradinghub.com/)
 - https://trading.wunderbit.co/en
   - https://docs.wunderbit.co/
 - https://psyquation.com/#premium
 - https://www.bots.io/
-- 
+- https://docs.luxalgo.com/ tv indicator set / bot
