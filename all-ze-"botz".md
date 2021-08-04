@@ -22,6 +22,7 @@ trading / anal "systems":
 ---
 libs
 - [Quantlib](https://www.quantlib.org/) (C++) with [repo](https://github.com/lballabio/QuantLib)
+- "bubble detector" model: https://github.com/Boulder-Investment-Technologies/lppls
 
 ---
 "backtesting":
