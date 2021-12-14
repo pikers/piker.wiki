@@ -1,2 +1,3 @@
 - https://www.youtube.com/watch?v=1zi7XVudxME
 - https://teddit.net/r/wallstreetbets/comments/mmoscr/some_presqueeze_hype_for_you_gentlemen/
+- [aggregate of all reddit threads pertaining to wsb trading](https://teddit.net/r/MillennialBets/comments/poq47f/read_me_how_to_use_this_subreddit_and_feature/)
