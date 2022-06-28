@@ -1,4 +1,5 @@
 Just a dump of educational links for now:
+- [introduction to options by the thetagang](https://old.reddit.com/r/thetagang/wiki/index)
 - [futures with stop vs. long option](https://www.cmegroup.com/education/articles-and-reports/futures-with-a-stop-vs-defined-outcomes-with-options.html)
 - [gamma exposure dashboard](http://stocks.tradingvolatility.net/gexDashboard) from the ever hilarious [tradingvolatility](http://stocks.tradingvolatility.net/)
 
