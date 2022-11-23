@@ -1,10 +1,10 @@
 welcome `piker`.
 
 - we are a nascent community of traders who seek to to bring openness and clarity to market systems and economic machinery.
-- pointing out charlatans (*charlys*) and incrementally removing their power is a prime objective.
-- we are [anti-fragile](https://en.wikipedia.org/wiki/Antifragile) in strategy, technology and philosophy.
-- we are in opposition to market owning/making/painting cartel.
-- we strive to operate on an optimal combination of [crocker's rules](http://sl4.org/crocker.html) and [charity](https://en.wikipedia.org/wiki/Principle_of_charity); we include the non-inclusive.
+- pointing out *charlys* and incrementally deleting their relevance is a prime objective.
+- we are [anti-fragile](https://en.wikipedia.org/wiki/Antifragile) in *strat*, *tech* and *philo*.
+- we are generally trading in opposition to market owning/making/painting cartel.
+- our community strives to operate on an optimal combination of [crocker's rules](http://sl4.org/crocker.html) and [charity](https://en.wikipedia.org/wiki/Principle_of_charity); we include the non-inclusive.
 
 this wiki is a stomping ground for ideas and resources that aren't clearly aggregated anywhere else and are often not easily found by retail traders in quality form.
  
