@@ -12,5 +12,3 @@ You will find many things trading and many things tailored to the financial nerd
 
 
 **NB:** this wiki may change form and be migrated elsewhere at any time so please be in communication with us before any large contributions or changes.
-
-Estar en coseno mi amigo.
