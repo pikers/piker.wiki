@@ -13,6 +13,7 @@ Working list of feeds some free some paid for (or delayed and free):
 - https://thefly.com/news.php
 - [redbox](https://www.redboxglobal.co.uk/): 
   - 7 day free trial
+- https://twitter.com/unusual_whales/
 
 ---
 
