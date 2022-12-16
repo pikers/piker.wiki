@@ -1,6 +1,6 @@
 > Anything worth doing is worth over doing,  moderation is for cowards.
 
-*- U.S. Navy Seal Mantra*
+*- SEAL Team Mantra*
 
 > Never, never complain about your enemies. Only losers complain. Drive them to complain about you.
 
