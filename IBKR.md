@@ -1,5 +1,5 @@
-### TWS Tips and Tricks
-#### faster options chart loading (works sometimes but seems to depend on the weather...):
+## TWS Tips and Tricks
+### faster options chart loading (works sometimes but seems to depend on the weather...):
 under *chart parameters* -> *chart parameters*:
 - set *Time Period* to *1min* (doesn't always seem to have a noticeable improvement)
 - set *What to show* to *Midpoint*
@@ -7,17 +7,17 @@ under *Additional Data and Features*
 - uncheck Bid/Ask
 - check Trades
 
-### TWS or Gateway Scanner filters/columns (through API access):
-#### price movement real time:
+## TWS or Gateway Scanner filters/columns (through API access):
+### price movement real time:
 - trades/min
 - STvol 3 (short term volume 3min), STvol 5 (short term volume 5min)
 - volume/min
-#### liquidity:
+### liquidity:
 - $volume
 - volume
 - trades
 - option volume
-#### size:
+### size:
 - market cap
 - shares outstanding
 
