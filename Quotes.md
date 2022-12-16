@@ -1,3 +1,7 @@
+> Anything worth doing is worth over doing,  moderation is for cowards.
+
+*- U.S. Navy Seal Mantra*
+
 > Never, never complain about your enemies. Only losers complain. Drive them to complain about you.
 
 *- Nassim Taleb*
@@ -21,3 +25,5 @@
 > In corporation religions as in others, the heretic must be cast out not because of the probability that he is wrong but because of the possibility that he is right.
 
 *- Antony Jay*
+
+
