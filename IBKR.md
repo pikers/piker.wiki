@@ -21,3 +21,6 @@ under *Additional Data and Features*
 - market cap
 - shares outstanding
 
+## Additional Tools/Libraries for Interacting with IBKR:
+- https://github.com/erdewit/ib_insync
+- https://github.com/IbcAlpha/IBC
