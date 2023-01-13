@@ -19,7 +19,7 @@ You will find many things trading and many things tailored to the financial nerd
 **NB:** this wiki may change form and be migrated elsewhere at any time so please be in communication with us before any large contributions or changes.
 
 ---
-### Tipz for noobz:
+### tipz for noobz:
 
 Sometimes it seems daunting to start somewhere on `piker`, whether it be in the code, trying to run `linux`, or interacting with the community via the `git` repo or in chat [on `matrix`](https://matrix.to/#/#fuf:matrix.org).
 
