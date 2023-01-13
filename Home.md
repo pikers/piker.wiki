@@ -1,4 +1,4 @@
-welcome `piker`.
+## welcome `piker`.
 
 as far as we know we are the first end-to-end *copy-left-FOSS* trading platform and community for the layman.
 
@@ -10,6 +10,7 @@ our self description in 6 bullets or less:
 - we primarily trade around/against the *mm* painter cartel.
 - our community strives to operate on an optimal combination of [crocker's rules](http://sl4.org/crocker.html) and [charity](https://en.wikipedia.org/wiki/Principle_of_charity); we embrace the *paradox of freedoms*, i.e. **we include the non-inclusive**.
 
+---
 this wiki is a stomping ground for ideas and resources that aren't clearly aggregated anywhere else and are often not easily found by retail traders in quality form.
  
 You will find many things trading and many things tailored to the financial nerd.
@@ -18,7 +19,7 @@ You will find many things trading and many things tailored to the financial nerd
 **NB:** this wiki may change form and be migrated elsewhere at any time so please be in communication with us before any large contributions or changes.
 
 ---
-Tips for noobz:
+### Tipz for noobz:
 
 Sometimes it seems daunting to start somewhere on `piker` whether it be in the code or interacting with the community via the `git` repo or on `matrix`.
 
