@@ -21,7 +21,7 @@ You will find many things trading and many things tailored to the financial nerd
 ---
 ### tipz for noobz:
 
-Sometimes it seems daunting to start somewhere on `piker`, whether it be in the code, trying to run `linux`, or interacting with the community via the `git` repo or in chat [on `matrix`](https://matrix.to/#/#fuf:matrix.org).
+Sometimes it seems daunting to start somewhere on `piker`, whether it be *hackzoring* the code, trying to run `linux`, or interacting with the community via the `git` repo or in chat [on `matrix`](https://matrix.to/#/#fuf:matrix.org).
 
 here are some links to highly suggested material in an effort to make your *self-help* journey more *smooth*:
 - https://en.wikipedia.org/wiki/Principle_of_charity
