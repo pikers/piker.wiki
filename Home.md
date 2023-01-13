@@ -12,3 +12,14 @@ You will find many things trading and many things tailored to the financial nerd
 
 
 **NB:** this wiki may change form and be migrated elsewhere at any time so please be in communication with us before any large contributions or changes.
+
+---
+Tips for noobz:
+
+Sometimes it seems daunting to start somewhere on `piker` whether it be in the code or interacting with the community via the `git` repo or on `matrix`.
+
+Here are some links to tips about how to make your journey more *smooth*:
+- https://en.wikipedia.org/wiki/Principle_of_charity
+- https://dontasktoask.com/
+- http://sl4.org/crocker.html
+- http://catern.com/constructive.html
