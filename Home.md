@@ -23,7 +23,7 @@ You will find many things trading and many things tailored to the financial nerd
 
 Sometimes it seems daunting to start somewhere on `piker`, whether it be in the code, trying to run `linux`, or interacting with the community via the `git` repo or in chat [on `matrix`](https://matrix.to/#/#fuf:matrix.org).
 
-Here are some links to tips about how to make your journey more *smooth*:
+here are some links to highly suggested material in an effort to make your *self-help* journey more *smooth*:
 - https://en.wikipedia.org/wiki/Principle_of_charity
 - https://dontasktoask.com/
 - http://sl4.org/crocker.html
