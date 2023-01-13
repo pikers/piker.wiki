@@ -1,6 +1,6 @@
 welcome `piker`.
 
-as far as we know, `piker` is the first end-to-end *copy-left-FOSS* trading platform and community for the layman.
+as far as we know we are the first end-to-end *copy-left-FOSS* trading platform and community for the layman.
 
 our self description in 6 bullets or less:
 
