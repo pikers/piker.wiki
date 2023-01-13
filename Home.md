@@ -23,3 +23,4 @@ Here are some links to tips about how to make your journey more *smooth*:
 - https://dontasktoask.com/
 - http://sl4.org/crocker.html
 - http://catern.com/constructive.html
+- https://xyproblem.info/
