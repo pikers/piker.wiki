@@ -4,7 +4,7 @@ as far as we know we are the first end-to-end *copy-left-FOSS* trading platform 
 
 our self description in 6 bullets or less:
 
-- we are a nascent community of traders who seek to to bring openness and clarity to market systems and economic machinery.
+- we are a nascent community of traders and hackerz who seek to to bring openness and clarity to market systems and economic machinery.
 - pointing out *charlys* and incrementally deleting their relevance is a prime objective.
 - we are [anti-fragile](https://en.wikipedia.org/wiki/Antifragile) in *strat*, *tech* and *philo*.
 - we primarily trade around/against the *mm* painter cartel.
