@@ -6,7 +6,7 @@ our self description in 6 bullets or less:
 
 - we are a nascent community of traders and hackerz who seek to to bring openness and clarity to market systems and economic machinery.
 - pointing out [*charlys*](https://github.com/pikers/piker/wiki/Slang) and incrementally deleting their relevance is a prime objective.
-- we are [anti-fragile](https://en.wikipedia.org/wiki/Antifragile) in *strat*, *tech* and *philo*.
+- we are [anti-fragile](https://en.wikipedia.org/wiki/Antifragile) and [decentralized](https://en.wikipedia.org/wiki/Decentralization) in *strat*, *tech* and *philo*.
 - we primarily trade around/against the *mm* painter cartel.
 - our community strives to operate on an optimal combination of [crocker's rules](http://sl4.org/crocker.html) and [charity](https://en.wikipedia.org/wiki/Principle_of_charity); we include the non-inclusive.
 
