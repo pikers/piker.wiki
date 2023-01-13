@@ -1,5 +1,8 @@
 A growing list of peeps who do not seem to be out for anyone's good but their own and generally speaking have done **nothing** tangibly useful for progressing our species or society:
 
+- bentral canks:
+  - https://www.ctvnews.ca/business/bank-of-canada-takes-to-twitter-to-set-record-straight-on-printing-money-claim-1.6049918
+
 - Gill Bates (a true example of a useless imagination):
   - https://biohackinfo.com/news-bill-gates-id2020-vaccine-implant-covid-19-digital-certificates/
   - https://biohackinfo.com/news-elizabeth-renieris-id2020-coronavirus-bill-gates-digital-certificate/
